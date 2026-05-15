@@ -1,0 +1,19 @@
+# Build
+target/
+build/
+node_modules/
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Env
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
